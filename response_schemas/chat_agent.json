@@ -1,0 +1,11 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "699b0b4909a8b14699050239",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "response": "string - The assistant's response message",
+    "suggested_followups": "array of strings - Suggested follow-up questions"
+  }
+}

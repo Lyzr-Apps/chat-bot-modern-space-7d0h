@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "chat_agent": {
+      "agent_id": "699b0b4909a8b14699050239",
+      "name": "Chat Agent",
+      "type": "single"
+    }
+  }
+}
